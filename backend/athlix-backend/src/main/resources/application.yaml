@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: athlix-backend
+
+  profiles:
+    active: dev
